@@ -74,7 +74,58 @@ Tailwind Traders required an interactive reporting solution to analyze sales per
 *Dashboard screenshots will be added here.*
 
 ---
+## 📸 Dashboard Screenshots
+### Sales Overview
 
+![Sales Overview](images/Sales%20Overview.png)
+
+---
+
+### Profit Overview
+
+![Profit Overview](images/Profit%20Overview.png)
+
+---
+
+### Executive Dashboard 1
+
+![Executive Dashboard 1](images/Executive%20Dashboard%201.png)
+
+---
+
+### Executive Dashboard 2
+
+![Executive Dashboard 2](images/Executive%20Dashboard%202.png)
+
+---
+
+### Executive Dashboard 3
+
+![Executive Dashboard 3](images/Executive%20Dashboard%203.png)
+
+---
+
+### Executive Dashboard 4
+
+![Executive Dashboard 4](images/Executive%20Dashboard%204.png)
+
+---
+
+### Executive Dashboard 5
+
+![Executive Dashboard 5](images/Executive%20Dashboard%205.png)
+
+---
+
+### Executive Dashboard 6
+
+![Executive Dashboard 6](images/Executive%20Dashboard%206.png)
+
+---
+
+### Executive Dashboard 7
+
+![Executive Dashboard 7](images/Executive%20Dashboard%207.png)
 ## Author
 
 **Siddharth Shrivastav**
